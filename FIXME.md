@@ -1,4 +1,4 @@
-`./build/lib/pisi/__init__.py:# FIXME: can't do this due to name clashes in config and other singletons booo
+./build/lib/pisi/__init__.py:# FIXME: can't do this due to name clashes in config and other singletons booo
 ./build/lib/pisi/actionsapi/autotools.py:    #FIXME: Only one package uses this until now, hmmm
 ./build/lib/pisi/actionsapi/get.py:    # FIXME: Currently it behave same as HOST,
 ./build/lib/pisi/actionsapi/pisitools.py:                #FIXME: In-place filtering is disabled when standard input is read
@@ -125,4 +125,3 @@
 ./tests/actionsapitests.py:        #FIXME: test incomplete
 ./tests/actionsapitests.py:        #FIXME: test incomplete
 ./tools/pygettext.py:        extractall = 0 # FIXME: currently this option has no effect at all.
-`
